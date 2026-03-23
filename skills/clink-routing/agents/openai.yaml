@@ -1,0 +1,3 @@
+display_name: Clink Routing
+short_description: Route clink work around host MCP timeout limits.
+default_prompt: Use the clink-routing skill to choose MCP or direct clink-cli execution for this task.
